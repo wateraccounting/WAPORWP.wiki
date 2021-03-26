@@ -1,0 +1,1 @@
+Please report your issues in the [Issues section](https://github.com/wateraccounting/WAPORWP/issues)
