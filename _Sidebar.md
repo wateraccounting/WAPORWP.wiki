@@ -15,12 +15,15 @@
 [Frequently Asked Questions](FAQ)
 
 # Tutorials
-[Tutorials](Tutorials)
+[Open Courseware](https://ocw.un-ihe.org/course/view.php?id=92)
 
-[Videos](Videos)
+[Videos](https://youtube.com/playlist?list=PLYLoAVsT8gZMCaROUkgXf6A_l3SOfPyGV)
 
 # Developers
 [Developers](Developers)
 
 # How to contribute?
 [How to contribute?](Contribute)
+
+# Projects
+[Water Productivity Improvement in Practice (Water-PIP)](https://waterpip.un-ihe.org/welcome-waterpip)
