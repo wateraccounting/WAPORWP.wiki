@@ -15,7 +15,7 @@
 [Frequently Asked Questions](FAQ)
 
 # Tutorials
-[Open Courseware](https://ocw.un-ihe.org/course/view.php?id=92)
+[Open Courseware](Open-Courseware)
 
 [Videos](https://youtube.com/playlist?list=PLYLoAVsT8gZMCaROUkgXf6A_l3SOfPyGV)
 
